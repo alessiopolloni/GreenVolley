@@ -1506,7 +1506,25 @@
       "indirizzo": "VIALE DANTE 76",
       "citta": "Capolona",
       "prov": "AR",
-      "risultato": null,
+      "risultato": {
+        "sets": [
+          {
+            "gv": 18,
+            "opp": 25
+          },
+          {
+            "gv": 10,
+            "opp": 25
+          },
+          {
+            "gv": 12,
+            "opp": 25
+          }
+        ],
+        "score": "0-3",
+        "esito": "P",
+        "note": "18-25, 10-25, 12-25"
+      },
       "stagione": "2026/2027",
       "campionato": "FIPAV U14F"
     },
@@ -1683,6 +1701,14 @@
   "notifiche": [
     {
       "data": "2026-11-28",
+      "ora": "21:34",
+      "tipo": "risultato",
+      "opponent": "CAPOLONA-SUBBIANO PALLAVOLO",
+      "esito": "P",
+      "score": "0-3"
+    },
+    {
+      "data": "2026-11-28",
       "ora": "14:04",
       "tipo": "unlike",
       "nome": "Mia",
@@ -1747,13 +1773,6 @@
       "tipo": "like",
       "nome": "Gabriele",
       "opponent": "CMG CASSERO 14"
-    },
-    {
-      "data": "2026-11-11",
-      "ora": "21:53",
-      "tipo": "like",
-      "nome": "Gabriele",
-      "opponent": "V.B. VOLLEY MUGELLO GIALLA"
     }
   ]
 }
