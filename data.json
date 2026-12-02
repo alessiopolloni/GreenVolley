@@ -1492,7 +1492,8 @@
       "stagione": "2026/2027",
       "campionato": "FIPAV U14F",
       "voti": {
-        "Alessio": "unlike"
+        "Alessio": "unlike",
+        "Mia": "unlike"
       }
     },
     {
@@ -1701,6 +1702,13 @@
   "notifiche": [
     {
       "data": "2026-12-02",
+      "ora": "14:03",
+      "tipo": "unlike",
+      "nome": "Mia",
+      "opponent": "GIOTTI VICTORIA VOLLEY U14"
+    },
+    {
+      "data": "2026-12-02",
       "ora": "14:01",
       "tipo": "like",
       "nome": "Mia",
@@ -1765,14 +1773,6 @@
       "tipo": "unlike",
       "nome": "Alessio",
       "opponent": "RINASCITA VOLLEY BLU"
-    },
-    {
-      "data": "2026-11-21",
-      "ora": "18:34",
-      "tipo": "risultato",
-      "opponent": "RINASCITA VOLLEY BLU",
-      "esito": "P",
-      "score": "0-3"
     }
   ]
 }
