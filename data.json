@@ -1207,7 +1207,8 @@
         "claudio": "like",
         "Cristiano": "like",
         "francesca": "like",
-        "Gabriele": "like"
+        "Gabriele": "like",
+        "Mia": "like"
       }
     },
     {
@@ -1706,6 +1707,13 @@
       "opponent": "SAN QUIRICO VOLLEY"
     },
     {
+      "data": "2026-12-02",
+      "ora": "14:01",
+      "tipo": "like",
+      "nome": "Mia",
+      "opponent": "SAN QUIRICO VOLLEY"
+    },
+    {
       "data": "2026-11-28",
       "ora": "21:34",
       "tipo": "risultato",
@@ -1765,13 +1773,6 @@
       "opponent": "RINASCITA VOLLEY BLU",
       "esito": "P",
       "score": "0-3"
-    },
-    {
-      "data": "2026-11-14",
-      "ora": "07:41",
-      "tipo": "like",
-      "nome": "s",
-      "opponent": "CMG CASSERO 14"
     }
   ]
 }
