@@ -1699,6 +1699,13 @@
   ],
   "notifiche": [
     {
+      "data": "2026-12-02",
+      "ora": "14:01",
+      "tipo": "like",
+      "nome": "Mia",
+      "opponent": "SAN QUIRICO VOLLEY"
+    },
+    {
       "data": "2026-11-28",
       "ora": "21:34",
       "tipo": "risultato",
@@ -1764,13 +1771,6 @@
       "ora": "07:41",
       "tipo": "like",
       "nome": "s",
-      "opponent": "CMG CASSERO 14"
-    },
-    {
-      "data": "2026-11-11",
-      "ora": "21:53",
-      "tipo": "like",
-      "nome": "Gabriele",
       "opponent": "CMG CASSERO 14"
     }
   ]
