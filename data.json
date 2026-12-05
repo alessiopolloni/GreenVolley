@@ -1553,11 +1553,15 @@
           {
             "gv": 25,
             "opp": 8
+          },
+          {
+            "gv": 25,
+            "opp": 16
           }
         ],
-        "score": "2-1",
+        "score": "3-1",
         "esito": "V",
-        "note": "19-25, 25-20, 25-8"
+        "note": "19-25, 25-20, 25-8, 25-16"
       },
       "stagione": "2026/2027",
       "campionato": "UISP U14F"
@@ -1719,6 +1723,14 @@
   ],
   "notifiche": [
     {
+      "data": "2026-12-05",
+      "ora": "19:46",
+      "tipo": "risultato",
+      "opponent": "SAN QUIRICO VOLLEY",
+      "esito": "V",
+      "score": "3-1"
+    },
+    {
       "data": "2026-12-02",
       "ora": "14:03",
       "tipo": "unlike",
@@ -1784,13 +1796,6 @@
       "opponent": "BVS EURORIPOLI",
       "campionato": "UISP U14F",
       "giornata": 7
-    },
-    {
-      "data": "2026-11-21",
-      "ora": "18:37",
-      "tipo": "unlike",
-      "nome": "Alessio",
-      "opponent": "RINASCITA VOLLEY BLU"
     }
   ]
 }
