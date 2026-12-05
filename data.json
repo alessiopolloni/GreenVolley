@@ -1566,7 +1566,8 @@
       "stagione": "2026/2027",
       "campionato": "UISP U14F",
       "voti": {
-        "Alessio": "like"
+        "Alessio": "like",
+        "Giova": "like"
       }
     },
     {
@@ -1727,6 +1728,13 @@
   "notifiche": [
     {
       "data": "2026-12-05",
+      "ora": "20:35",
+      "tipo": "like",
+      "nome": "Giova",
+      "opponent": "SAN QUIRICO VOLLEY"
+    },
+    {
+      "data": "2026-12-05",
       "ora": "20:07",
       "tipo": "like",
       "nome": "Alessio",
@@ -1790,14 +1798,6 @@
       "opponent": "GIOTTI VICTORIA VOLLEY U14",
       "esito": "P",
       "score": "0-3"
-    },
-    {
-      "data": "2026-11-22",
-      "ora": "08:48",
-      "tipo": "modifica",
-      "opponent": "BVS EURORIPOLI",
-      "campionato": "UISP U14F",
-      "giornata": 7
     }
   ]
 }
