@@ -1564,7 +1564,10 @@
         "note": "19-25, 25-20, 25-8, 25-16"
       },
       "stagione": "2026/2027",
-      "campionato": "UISP U14F"
+      "campionato": "UISP U14F",
+      "voti": {
+        "Alessio": "like"
+      }
     },
     {
       "n": "s2026_2027_uisp_04",
@@ -1724,6 +1727,13 @@
   "notifiche": [
     {
       "data": "2026-12-05",
+      "ora": "20:07",
+      "tipo": "like",
+      "nome": "Alessio",
+      "opponent": "SAN QUIRICO VOLLEY"
+    },
+    {
+      "data": "2026-12-05",
       "ora": "19:46",
       "tipo": "risultato",
       "opponent": "SAN QUIRICO VOLLEY",
@@ -1784,14 +1794,6 @@
     {
       "data": "2026-11-22",
       "ora": "08:48",
-      "tipo": "modifica",
-      "opponent": "BVS EURORIPOLI",
-      "campionato": "UISP U14F",
-      "giornata": 7
-    },
-    {
-      "data": "2026-11-22",
-      "ora": "08:47",
       "tipo": "modifica",
       "opponent": "BVS EURORIPOLI",
       "campionato": "UISP U14F",
