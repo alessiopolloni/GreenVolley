@@ -1540,7 +1540,17 @@
       "indirizzo": "P.ZZA DOLCI 1",
       "citta": "Firenze",
       "prov": "FI",
-      "risultato": null,
+      "risultato": {
+        "sets": [
+          {
+            "gv": 19,
+            "opp": 25
+          }
+        ],
+        "score": "0-1",
+        "esito": "P",
+        "note": "19-25"
+      },
       "stagione": "2026/2027",
       "campionato": "UISP U14F"
     },
