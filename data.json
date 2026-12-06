@@ -1605,7 +1605,10 @@
         "note": "25-9, 24-26, 25-13, 25-19"
       },
       "stagione": "2026/2027",
-      "campionato": "UISP U14F"
+      "campionato": "UISP U14F",
+      "voti": {
+        "Alessio": "like"
+      }
     },
     {
       "n": "s2026_2027_fipav_u14f_14266",
@@ -1750,6 +1753,13 @@
   "notifiche": [
     {
       "data": "2026-12-06",
+      "ora": "17:12",
+      "tipo": "like",
+      "nome": "Alessio",
+      "opponent": "POL. SIECI"
+    },
+    {
+      "data": "2026-12-06",
       "ora": "17:02",
       "tipo": "risultato",
       "opponent": "POL. SIECI",
@@ -1813,13 +1823,6 @@
       "tipo": "unlike",
       "nome": "Mia",
       "opponent": "VALDARNO PROJECT MONTEVARCHI BLU"
-    },
-    {
-      "data": "2026-11-22",
-      "ora": "12:10",
-      "tipo": "unlike",
-      "nome": "Alessio",
-      "opponent": "GIOTTI VICTORIA VOLLEY U14"
     }
   ]
 }
