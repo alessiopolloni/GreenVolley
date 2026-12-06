@@ -1629,11 +1629,11 @@
       "n": "s2026_2027_uisp_07",
       "giornata": 7,
       "data": "2026-12-12",
-      "ora": "15:30",
+      "ora": "15:00",
       "casa": "BVS EURORIPOLI",
       "trasferta": "ASD GREEN VOLLEY",
-      "impianto": "Palazzetto IT A. Volta",
-      "indirizzo": "Palestra Volta, via del Pratello",
+      "impianto": "Palazzetto Gobetti",
+      "indirizzo": "Palazzett9 Gobetti, via della Nave",
       "citta": "Bagno a Ripoli",
       "prov": "FI",
       "risultato": null,
@@ -1753,6 +1753,14 @@
   "notifiche": [
     {
       "data": "2026-12-06",
+      "ora": "19:20",
+      "tipo": "modifica",
+      "opponent": "BVS EURORIPOLI",
+      "campionato": "UISP U14F",
+      "giornata": 7
+    },
+    {
+      "data": "2026-12-06",
       "ora": "17:12",
       "tipo": "like",
       "nome": "Alessio",
@@ -1816,13 +1824,6 @@
       "opponent": "CAPOLONA-SUBBIANO PALLAVOLO",
       "esito": "P",
       "score": "0-3"
-    },
-    {
-      "data": "2026-11-28",
-      "ora": "14:04",
-      "tipo": "unlike",
-      "nome": "Mia",
-      "opponent": "VALDARNO PROJECT MONTEVARCHI BLU"
     }
   ]
 }
