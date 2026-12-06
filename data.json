@@ -1594,11 +1594,15 @@
           {
             "gv": 25,
             "opp": 13
+          },
+          {
+            "gv": 25,
+            "opp": 19
           }
         ],
-        "score": "2-1",
+        "score": "3-1",
         "esito": "V",
-        "note": "25-9, 24-26, 25-13"
+        "note": "25-9, 24-26, 25-13, 25-19"
       },
       "stagione": "2026/2027",
       "campionato": "UISP U14F"
@@ -1745,6 +1749,14 @@
   ],
   "notifiche": [
     {
+      "data": "2026-12-06",
+      "ora": "17:02",
+      "tipo": "risultato",
+      "opponent": "POL. SIECI",
+      "esito": "V",
+      "score": "3-1"
+    },
+    {
       "data": "2026-12-05",
       "ora": "20:35",
       "tipo": "like",
@@ -1808,14 +1820,6 @@
       "tipo": "unlike",
       "nome": "Alessio",
       "opponent": "GIOTTI VICTORIA VOLLEY U14"
-    },
-    {
-      "data": "2026-11-22",
-      "ora": "12:09",
-      "tipo": "risultato",
-      "opponent": "GIOTTI VICTORIA VOLLEY U14",
-      "esito": "P",
-      "score": "0-3"
     }
   ]
 }
