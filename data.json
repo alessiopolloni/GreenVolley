@@ -1632,8 +1632,8 @@
       "ora": "15:00",
       "casa": "BVS EURORIPOLI",
       "trasferta": "ASD GREEN VOLLEY",
-      "impianto": "Palazzetto Gobetti",
-      "indirizzo": "Palazzetto Gobetti, via della Nave",
+      "impianto": "PALAZZETTO GOBETTI",
+      "indirizzo": "PALAZZETTO GOBETTI, VIA DELLA NAVE",
       "citta": "Bagno a Ripoli",
       "prov": "FI",
       "risultato": null,
@@ -1753,6 +1753,14 @@
   "notifiche": [
     {
       "data": "2026-12-06",
+      "ora": "19:24",
+      "tipo": "modifica",
+      "opponent": "BVS EURORIPOLI",
+      "campionato": "UISP U14F",
+      "giornata": 7
+    },
+    {
+      "data": "2026-12-06",
       "ora": "19:21",
       "tipo": "modifica",
       "opponent": "BVS EURORIPOLI",
@@ -1818,13 +1826,6 @@
       "tipo": "unlike",
       "nome": "Mia",
       "opponent": "GIOTTI VICTORIA VOLLEY U14"
-    },
-    {
-      "data": "2026-12-02",
-      "ora": "14:01",
-      "tipo": "like",
-      "nome": "Mia",
-      "opponent": "SAN QUIRICO VOLLEY"
     }
   ]
 }
