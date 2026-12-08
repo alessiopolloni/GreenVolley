@@ -1607,7 +1607,8 @@
       "stagione": "2026/2027",
       "campionato": "UISP U14F",
       "voti": {
-        "Alessio": "like"
+        "Alessio": "like",
+        "Mia": "like"
       }
     },
     {
@@ -1752,6 +1753,13 @@
   ],
   "notifiche": [
     {
+      "data": "2026-12-08",
+      "ora": "12:22",
+      "tipo": "like",
+      "nome": "Mia",
+      "opponent": "POL. SIECI"
+    },
+    {
       "data": "2026-12-06",
       "ora": "19:24",
       "tipo": "modifica",
@@ -1819,13 +1827,6 @@
       "opponent": "SAN QUIRICO VOLLEY",
       "esito": "V",
       "score": "3-1"
-    },
-    {
-      "data": "2026-12-02",
-      "ora": "14:03",
-      "tipo": "unlike",
-      "nome": "Mia",
-      "opponent": "GIOTTI VICTORIA VOLLEY U14"
     }
   ]
 }
