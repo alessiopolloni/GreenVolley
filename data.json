@@ -1635,11 +1635,15 @@
           {
             "gv": 20,
             "opp": 25
+          },
+          {
+            "gv": 11,
+            "opp": 25
           }
         ],
-        "score": "1-2",
+        "score": "1-3",
         "esito": "P",
-        "note": "25-21, 12-25, 20-25"
+        "note": "25-21, 12-25, 20-25, 11-25"
       },
       "stagione": "2026/2027",
       "campionato": "FIPAV U14F"
@@ -1771,6 +1775,14 @@
   ],
   "notifiche": [
     {
+      "data": "2026-12-09",
+      "ora": "18:48",
+      "tipo": "risultato",
+      "opponent": "CLUB AREZZO 14F 2013 ROSA",
+      "esito": "P",
+      "score": "1-3"
+    },
+    {
       "data": "2026-12-08",
       "ora": "12:22",
       "tipo": "like",
@@ -1837,14 +1849,6 @@
       "tipo": "like",
       "nome": "Alessio",
       "opponent": "SAN QUIRICO VOLLEY"
-    },
-    {
-      "data": "2026-12-05",
-      "ora": "19:46",
-      "tipo": "risultato",
-      "opponent": "SAN QUIRICO VOLLEY",
-      "esito": "V",
-      "score": "3-1"
     }
   ]
 }
