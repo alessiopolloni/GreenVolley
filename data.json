@@ -1709,7 +1709,7 @@
       "campionato": "FIPAV U14F",
       "voti": {
         "Sandra": "unlike",
-        "Mia": "unlike"
+        "Mia": "like"
       }
     },
     {
@@ -1774,6 +1774,13 @@
     }
   ],
   "notifiche": [
+    {
+      "data": "2026-12-09",
+      "ora": "19:20",
+      "tipo": "like",
+      "nome": "Mia",
+      "opponent": "VALDARNO PROJECT MONTEVARCHI BLU"
+    },
     {
       "data": "2026-12-09",
       "ora": "18:48",
@@ -1841,13 +1848,6 @@
       "ora": "20:35",
       "tipo": "like",
       "nome": "Giova",
-      "opponent": "SAN QUIRICO VOLLEY"
-    },
-    {
-      "data": "2026-12-05",
-      "ora": "20:07",
-      "tipo": "like",
-      "nome": "Alessio",
       "opponent": "SAN QUIRICO VOLLEY"
     }
   ]
