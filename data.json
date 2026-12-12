@@ -1664,11 +1664,15 @@
           {
             "gv": 12,
             "opp": 25
+          },
+          {
+            "gv": 21,
+            "opp": 25
           }
         ],
-        "score": "0-1",
+        "score": "0-2",
         "esito": "P",
-        "note": "12-25"
+        "note": "12-25, 21-25"
       },
       "stagione": "2026/2027",
       "campionato": "UISP U14F"
