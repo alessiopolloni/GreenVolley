@@ -1668,11 +1668,15 @@
           {
             "gv": 21,
             "opp": 25
+          },
+          {
+            "gv": 17,
+            "opp": 25
           }
         ],
-        "score": "0-2",
+        "score": "0-3",
         "esito": "P",
-        "note": "12-25, 21-25"
+        "note": "12-25, 21-25, 17-25"
       },
       "stagione": "2026/2027",
       "campionato": "UISP U14F"
@@ -1789,6 +1793,14 @@
   ],
   "notifiche": [
     {
+      "data": "2026-12-12",
+      "ora": "16:17",
+      "tipo": "risultato",
+      "opponent": "BVS EURORIPOLI",
+      "esito": "P",
+      "score": "0-3"
+    },
+    {
       "data": "2026-12-09",
       "ora": "20:41",
       "tipo": "unlike",
@@ -1855,14 +1867,6 @@
       "tipo": "like",
       "nome": "Alessio",
       "opponent": "POL. SIECI"
-    },
-    {
-      "data": "2026-12-06",
-      "ora": "17:02",
-      "tipo": "risultato",
-      "opponent": "POL. SIECI",
-      "esito": "V",
-      "score": "3-1"
     }
   ]
 }
