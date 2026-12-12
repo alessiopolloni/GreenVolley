@@ -1659,7 +1659,17 @@
       "indirizzo": "PALAZZETTO GOBETTI, VIA DELLA NAVE",
       "citta": "Bagno a Ripoli",
       "prov": "FI",
-      "risultato": null,
+      "risultato": {
+        "sets": [
+          {
+            "gv": 12,
+            "opp": 25
+          }
+        ],
+        "score": "0-1",
+        "esito": "P",
+        "note": "12-25"
+      },
       "stagione": "2026/2027",
       "campionato": "UISP U14F"
     },
