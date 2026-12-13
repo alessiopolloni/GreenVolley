@@ -1682,7 +1682,10 @@
         "note": "12-25, 21-25, 17-25"
       },
       "stagione": "2026/2027",
-      "campionato": "UISP U14F"
+      "campionato": "UISP U14F",
+      "voti": {
+        "Alessio": "unlike"
+      }
     },
     {
       "n": "s2026_2027_fipav_u14f_14270",
@@ -1822,6 +1825,13 @@
       "ora": "12:06",
       "tipo": "unlike",
       "nome": "Alessio",
+      "opponent": "BVS EURORIPOLI"
+    },
+    {
+      "data": "2026-12-13",
+      "ora": "12:06",
+      "tipo": "unlike",
+      "nome": "Alessio",
       "opponent": "CLUB AREZZO 14F 2013 ROSA"
     },
     {
@@ -1882,14 +1892,6 @@
       "tipo": "like",
       "nome": "Mia",
       "opponent": "POL. SIECI"
-    },
-    {
-      "data": "2026-12-06",
-      "ora": "19:24",
-      "tipo": "modifica",
-      "opponent": "BVS EURORIPOLI",
-      "campionato": "UISP U14F",
-      "giornata": 7
     }
   ]
 }
