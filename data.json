@@ -1714,7 +1714,8 @@
       "stagione": "2026/2027",
       "campionato": "FIPAV U14F",
       "voti": {
-        "Giova": "like"
+        "Giova": "like",
+        "Alessio": "like"
       }
     },
     {
@@ -1815,6 +1816,13 @@
   "notifiche": [
     {
       "data": "2026-12-13",
+      "ora": "12:06",
+      "tipo": "like",
+      "nome": "Alessio",
+      "opponent": "U14F SAVINESE PINK"
+    },
+    {
+      "data": "2026-12-13",
       "ora": "11:50",
       "tipo": "like",
       "nome": "Giova",
@@ -1876,14 +1884,6 @@
     {
       "data": "2026-12-06",
       "ora": "19:21",
-      "tipo": "modifica",
-      "opponent": "BVS EURORIPOLI",
-      "campionato": "UISP U14F",
-      "giornata": 7
-    },
-    {
-      "data": "2026-12-06",
-      "ora": "19:20",
       "tipo": "modifica",
       "opponent": "BVS EURORIPOLI",
       "campionato": "UISP U14F",
