@@ -1755,7 +1755,8 @@
       "campionato": "FIPAV U14F",
       "voti": {
         "Sandra": "unlike",
-        "Mia": "unlike"
+        "Mia": "unlike",
+        "s": "unlike"
       }
     },
     {
@@ -1822,6 +1823,13 @@
   "notifiche": [
     {
       "data": "2026-12-13",
+      "ora": "15:52",
+      "tipo": "unlike",
+      "nome": "s",
+      "opponent": "VALDARNO PROJECT MONTEVARCHI BLU"
+    },
+    {
+      "data": "2026-12-13",
       "ora": "12:06",
       "tipo": "unlike",
       "nome": "Alessio",
@@ -1885,13 +1893,6 @@
       "opponent": "CLUB AREZZO 14F 2013 ROSA",
       "esito": "P",
       "score": "1-3"
-    },
-    {
-      "data": "2026-12-08",
-      "ora": "12:22",
-      "tipo": "like",
-      "nome": "Mia",
-      "opponent": "POL. SIECI"
     }
   ]
 }
