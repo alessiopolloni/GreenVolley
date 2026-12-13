@@ -1692,7 +1692,17 @@
       "indirizzo": "VIA MODESTA ROSSA, 150",
       "citta": "Monte San Savino",
       "prov": "AR",
-      "risultato": null,
+      "risultato": {
+        "sets": [
+          {
+            "gv": 25,
+            "opp": 16
+          }
+        ],
+        "score": "1-0",
+        "esito": "V",
+        "note": "25-16"
+      },
       "stagione": "2026/2027",
       "campionato": "FIPAV U14F"
     },
