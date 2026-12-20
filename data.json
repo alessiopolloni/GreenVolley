@@ -1755,7 +1755,10 @@
         "note": "25-18, 25-14, 25-18"
       },
       "stagione": "2026/2027",
-      "campionato": "UISP U14F"
+      "campionato": "UISP U14F",
+      "voti": {
+        "Alessio": "like"
+      }
     },
     {
       "n": "s2026_2027_fipav_u14f_14277",
@@ -1840,6 +1843,13 @@
   "notifiche": [
     {
       "data": "2026-12-20",
+      "ora": "16:37",
+      "tipo": "like",
+      "nome": "Alessio",
+      "opponent": "V.B. VOLLEY MUGELLO GIALLA"
+    },
+    {
+      "data": "2026-12-20",
       "ora": "16:03",
       "tipo": "risultato",
       "opponent": "V.B. VOLLEY MUGELLO GIALLA",
@@ -1901,13 +1911,6 @@
       "data": "2026-12-09",
       "ora": "20:41",
       "tipo": "unlike",
-      "nome": "Mia",
-      "opponent": "VALDARNO PROJECT MONTEVARCHI BLU"
-    },
-    {
-      "data": "2026-12-09",
-      "ora": "19:20",
-      "tipo": "like",
       "nome": "Mia",
       "opponent": "VALDARNO PROJECT MONTEVARCHI BLU"
     }
