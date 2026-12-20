@@ -1744,11 +1744,15 @@
           {
             "gv": 25,
             "opp": 14
+          },
+          {
+            "gv": 25,
+            "opp": 18
           }
         ],
-        "score": "2-0",
+        "score": "3-0",
         "esito": "V",
-        "note": "25-18, 25-14"
+        "note": "25-18, 25-14, 25-18"
       },
       "stagione": "2026/2027",
       "campionato": "UISP U14F"
@@ -1835,6 +1839,14 @@
   ],
   "notifiche": [
     {
+      "data": "2026-12-20",
+      "ora": "16:03",
+      "tipo": "risultato",
+      "opponent": "V.B. VOLLEY MUGELLO GIALLA",
+      "esito": "V",
+      "score": "3-0"
+    },
+    {
       "data": "2026-12-13",
       "ora": "15:52",
       "tipo": "unlike",
@@ -1898,14 +1910,6 @@
       "tipo": "like",
       "nome": "Mia",
       "opponent": "VALDARNO PROJECT MONTEVARCHI BLU"
-    },
-    {
-      "data": "2026-12-09",
-      "ora": "18:48",
-      "tipo": "risultato",
-      "opponent": "CLUB AREZZO 14F 2013 ROSA",
-      "esito": "P",
-      "score": "1-3"
     }
   ]
 }
