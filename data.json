@@ -1841,6 +1841,13 @@
   ],
   "notifiche": [
     {
+      "data": "2026-12-21",
+      "ora": "14:04",
+      "tipo": "unlike",
+      "nome": "Mia",
+      "opponent": "VALDARNO PROJECT MONTEVARCHI BLU"
+    },
+    {
       "data": "2026-12-20",
       "ora": "16:37",
       "tipo": "like",
@@ -1905,13 +1912,6 @@
       "opponent": "BVS EURORIPOLI",
       "esito": "P",
       "score": "0-3"
-    },
-    {
-      "data": "2026-12-09",
-      "ora": "20:41",
-      "tipo": "unlike",
-      "nome": "Mia",
-      "opponent": "VALDARNO PROJECT MONTEVARCHI BLU"
     }
   ]
 }
